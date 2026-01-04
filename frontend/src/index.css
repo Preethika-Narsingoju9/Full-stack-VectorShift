@@ -1,0 +1,72 @@
+
+ @import 'reactflow/dist/style.css';
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #0f172a 100%);
+  min-height: 100vh;
+}
+
+/* Canvas Border + Bright Grid Dots */
+.react-flow__renderer {
+  border: 3px solid rgba(255, 255, 255, 0.15) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 32px 64px rgba(0, 0, 0, 0.4) !important;
+  background: rgba(15, 23, 42, 0.6) !important;
+}
+
+/* VISIBLE GRID DOTS */
+.react-flow__background {
+  background-color: transparent !important;
+}
+
+.react-flow__grid-dot {
+  stroke: rgba(148, 163, 184, 0.6) !important;
+  stroke-width: 1 !important;
+}
+
+/* Perfect Nodes */
+.react-flow__node {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.4) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15) !important;
+}
+
+.react-flow__handle {
+  width: 14px !important; height: 14px !important;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6) !important;
+}
+.react-flow__edge-path {
+  stroke: #667eea !important;
+  stroke-width: 3px !important;
+  fill: none !important;
+}
+
+.react-flow__edge-marker {
+  stroke: #667eea !important;
+  fill: #667eea !important;
+}
+/* Smooth Arrow Lines */
+.react-flow__edges {
+  pointer-events: none;
+}
+.react-flow__connectionline {
+  stroke: #3b82f6;
+  stroke-width: 3px;
+}
+.react-flow__edge-path {
+  stroke: #3b82f6 !important;
+  stroke-width: 3px !important;
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+}
+.react-flow__edge .react-flow__edge-marker {
+  stroke: #3b82f6 !important;
+  fill: #3b82f6 !important;
+}
